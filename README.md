@@ -5,6 +5,7 @@
 
 A deep learning application to detect plant leaf diseases using PyTorch and a pretrained ResNet model. The app allows users to upload a leaf image, and it predicts the disease class with confidence. Built with Streamlit for an interactive interface.
 
+link :https://huggingface.co/spaces/Giovanni06/Plant_Diseases_Detector
 ---
 
 ## Features
@@ -109,8 +110,7 @@ Plant-disease-detection-App/
 
 MIT License – feel free to use and modify for personal and research projects.
 
----
 
-If you want, I can also **write a shorter, more visually appealing version with badges and sections for GitHub**, which makes it look more professional for your repo homepage.
+---   
 
-Do you want me to do that?
+
